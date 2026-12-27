@@ -1,4 +1,4 @@
-# Face Classification and Verification using CNN (HW2P2)
+# Image Recognition and Face Verification
 
 **Student / Author:** Chaudhary Babar Ali (`2022-CE-38-A1`)  
 **Course:** 11-785 Introduction to Deep Learning — Homework 2 Part 2 (Image Recognition and Verification)
